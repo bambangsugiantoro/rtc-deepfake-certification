@@ -1,0 +1,7 @@
+name,role,real_dir,fake_dir,max_per_class
+A_train,train,C:\deepfake\real-vs-fake\real_vs_fake\real-vs-fake\train\real,C:\deepfake\real-vs-fake\real_vs_fake\real-vs-fake\train\fake,5000
+A_val,val,C:\deepfake\real-vs-fake\real_vs_fake\real-vs-fake\valid\real,C:\deepfake\real-vs-fake\real_vs_fake\real-vs-fake\valid\fake,1000
+A_cal,source,C:\deepfake\agca_data\A_cal\real,C:\deepfake\agca_data\A_cal\fake,0
+A_test,source,C:\deepfake\agca_data\A_test\real,C:\deepfake\agca_data\A_test\fake,0
+B,target,C:\deepfake\genB\test\real,C:\deepfake\genB\test\fake,0
+C,target,C:\deepfake\genC\test\real,C:\deepfake\genC\test\fake,0
